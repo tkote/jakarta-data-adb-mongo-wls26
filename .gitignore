@@ -1,0 +1,12 @@
+.*
+!.gitignore
+!.env.example
+
+domain.properties
+*.jar
+weblogic/drivers/
+target/
+__pycache__/
+
+AGENTS.md
+memo.md
